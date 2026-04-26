@@ -1,0 +1,18 @@
+Exporter serving metrics at http://localhost:9000/metrics
+--- Vaccine Cold Chain Monitor: ONLINE ---
+Watching Contract: 0x33F4a2E02975Fe83516d122F4DA807f71836aAA8
+[4:35:28 PM] ✅ MONITORING: Temperature is 22°C
+[4:35:50 PM] ✅ MONITORING: Temperature is 22°C
+[4:36:19 PM] ✅ MONITORING: Temperature is 22°C
+[4:36:31 PM] ✅ MONITORING: Temperature is 22°C
+[4:36:43 PM] ✅ MONITORING: Temperature is 22°C
+[4:37:11 PM] ✅ MONITORING: Temperature is 22°C
+[4:37:30 PM] ✅ MONITORING: Temperature is 22°C
+[4:38:10 PM] ✅ MONITORING: Temperature is 22°C
+[4:38:23 PM] ✅ MONITORING: Temperature is 22°C
+[4:38:38 PM] ✅ MONITORING: Temperature is 22°C
+[4:39:19 PM] ✅ MONITORING: Temperature is 22°C
+[4:39:40 PM] ✅ MONITORING: Temperature is 22°C
+[4:40:00 PM] ✅ MONITORING: Temperature is 22°C
+[4:40:41 PM] ✅ MONITORING: Temperature is 22°C
+[4:40:53 PM] ✅ MONITORING: Temperature is 22°C
